@@ -1,7 +1,7 @@
 # mohiemen.com
 
 Personal site for M A Mohiemen Tanim: industrial engineer, innovation
-consultant, and founder of Intelactory.
+consultant, and CTO of Intelactory.
 
 Static site, no build step. Pages: `index.html`, `register.html`,
 `intelactory.html`.
